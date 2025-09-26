@@ -21,5 +21,8 @@
   "devDependencies": {
     "@types/node": "^22.7.0",
     "typescript": "~5.5.0"
+  },
+  "dependencies": {
+    "agent-tars": "file:vendor/agent-tars"
   }
 }
