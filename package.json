@@ -1,0 +1,25 @@
+{
+  "name": "@vam/ui-tars-control",
+  "version": "0.1.0",
+  "description": "Agent TARS control layer for VAMDAO — Remote Operator + Hybrid Browser Agent (SR-113).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/controls.js",
+  "bin": {
+    "ui-tars": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc --pretty",
+    "dev": "tsc -w",
+    "start": "node dist/cli.js",
+    "remote": "node dist/cli.js remote $ORBIS_HOST",
+    "browser": "node dist/cli.js browser"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "typescript": "~5.5.0"
+  }
+}
